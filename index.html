@@ -12,182 +12,51 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="description" content="Foto & pemandu wisata di Paris. Mulai €90, semua foto RAW.">
 <meta property="og:description" content="Foto & pemandu wisata di Paris. Mulai €90, semua foto RAW.">
-<meta name="theme-color" content="#f7f5f0" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="#1b1a17" media="(prefers-color-scheme: dark)">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,500..800&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;1,8..60,400&display=swap" rel="stylesheet">
-<script data-goatcounter="https://ihzaparis.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
-/* Hallmark · shape: Portfolio Grid (draw 76aa95 dealt Letter; swapped, the brand speaks as "kami", not a founder's letter) · genre: editorial · theme: Editorial (deal 1/3, seed photo-session-booking-tourists-6c24·781f84c4·2026-12-05·r0) · redesign: full
- * hero: Stage (draw dealt Index; swapped, the photographs are the reason to come) · nav: edge-aligned bar over the heavy rule · footer: mast · imagery: photographs (the user's own) · signature: a contact sheet of six sessions, six clients, six places, on the first screen
- * axes: light/display-condensed/chromatic-green · posture: restrained · contrast: pass · fold: pass · modes: light+dark · job: book · draw: 76aa95 · v2.0.0 */
-/* Hallmark · pre-emit critique: P4 H4 E4 S4 R4 V4 · weakest: P, a booking page argues little; let the contact sheet and the price rows carry it instead of claims */
-/* Hallmark · waive 83 · a portfolio of the user's own work, 106 real sessions · it is what a client comes to see */
-/* Hallmark · reworded "Foto di Paris, bersama fotografer yang juga pemandu kotanya." to "Difoto dan dipandu keliling Paris." · 58 names the long head */
-/* Hallmark · dropped 100% · the hero figure row */
-/* Hallmark · note: dropped the hero figure row (€90, 100% RAW, 2×24 jam, ID EN FR) · 58 and 69; each fact still sits in the packages, steps and FAQ */
-/* Hallmark · waive 44c · the visual is a six-frame contact sheet; the linter measures its middle frame · the sheet as a whole sits beside the text, centred on it */
-/* Hallmark · brand kept: WhatsApp green #1DA851 on every booking action (owner's rule); ink text on it for 4.5:1 */
-@import url("./tokens.css");
-@import url("./base.css");
-
-body { color: var(--color-ink-2); font-size: 1.0625rem; font-optical-sizing: auto; font-variant-numeric: oldstyle-nums; }
-h1, h2, h3 { font-weight: var(--display-weight); font-variation-settings: "wdth" 75, "opsz" 96; color: var(--color-ink); font-variant-numeric: lining-nums tabular-nums; }
-small, figcaption, nav, .btn, .tag, .label, .lang button, .chips button, summary { font-family: var(--font-display); font-weight: 500; font-variation-settings: "opsz" 12; }
-html[data-lang=id] [lang=en], html[data-lang=en] [lang=id] { display: none !important; }
-section { padding-block: var(--section-gap); }
-.opens { border-top: var(--rule-heavy) solid var(--color-ink); padding-top: var(--space-lg); }
-
-/* controls, eight states */
-.btn { display: inline-flex; align-items: center; justify-content: center; gap: var(--space-xs); min-height: 48px; padding: 0 var(--space-lg); border: var(--rule-hair) solid var(--color-wa); border-radius: 0; background: var(--color-wa); color: var(--color-wa-ink); font-size: var(--text-md); font-weight: 500; white-space: nowrap; text-decoration: none; cursor: pointer; transition: background-color var(--dur-short) var(--ease-out), transform var(--dur-micro) var(--ease-out); }
-.btn:hover { background: var(--color-wa-hover); border-color: var(--color-wa-hover); }
-.btn:active { transform: translateY(1px); }
-.btn:focus-visible { outline: 2px solid var(--color-focus); outline-offset: 2px; }
-.btn:disabled, .btn[aria-disabled="true"] { opacity: 0.55; cursor: not-allowed; transform: none; }
-.btn svg { flex: none; }
-.btn--quiet { background: transparent; color: var(--color-ink); border-color: var(--color-ink); }
-.btn--quiet:hover { background: var(--color-paper-2); border-color: var(--color-ink); }
-a:not(.btn):hover { text-decoration-color: var(--color-accent); }
-button { color: inherit; }
-button:focus-visible, a:focus-visible, summary:focus-visible { outline: 2px solid var(--color-focus); outline-offset: 2px; }
-button:active { transform: translateY(1px); }
-button:disabled { opacity: 0.55; cursor: not-allowed; }
-
-/* nav */
-.top { position: sticky; top: 0; z-index: var(--z-sticky-nav); background: var(--color-paper); border-bottom: var(--rule-heavy) solid var(--color-ink); }
-.top .container { display: flex; align-items: center; gap: var(--space-lg); min-height: 68px; }
-.logo { font-family: var(--font-display); font-weight: 800; font-variation-settings: "wdth" 75, "opsz" 48; font-size: var(--text-xl); letter-spacing: var(--tracking-display); color: var(--color-ink); text-decoration: none; white-space: nowrap; line-height: 1; }
-.nav { display: flex; gap: var(--space-lg); margin-left: auto; }
-.nav a { white-space: nowrap; font-size: var(--text-sm); color: var(--color-ink-2); text-decoration: none; }
-.nav a:hover { color: var(--color-ink); text-decoration: underline; text-decoration-color: var(--color-accent); }
-.lang { display: flex; border: var(--rule-hair) solid var(--color-ink); }
-.lang button { border: 0; background: none; color: var(--color-ink-2); font-size: var(--text-sm); min-width: 44px; min-height: 40px; cursor: pointer; transition: background-color var(--dur-short) var(--ease-out); }
-.lang button:hover { background: var(--color-paper-2); }
-.lang button[aria-pressed=true] { background: var(--color-ink); color: var(--color-paper); }
-.top .btn { min-height: 40px; padding: 0 var(--space-md); font-size: var(--text-sm); }
-@media (max-width: 72rem) { .nav { display: none; } .lang { margin-left: auto; } }
-@media (max-width: 35rem) { .btn { white-space: normal; text-align: left; max-width: 100%; } }
-@media (max-width: 30rem) { .top .container { gap: var(--space-sm); } .logo { font-size: var(--text-md); } .top .btn b { display: none; } .top .btn { width: 44px; padding: 0; } }
-
-/* hero: text on five columns, a contact sheet on seven */
-.hero { padding-block: var(--space-xl); }
-.hero .container { display: grid; grid-template-columns: minmax(0, 1fr) minmax(420px, min(calc(100dvh - 250px), 58%)); gap: var(--space-3xl); align-items: center; min-height: calc(100dvh - 72px - 2 * var(--space-xl)); }
-.hero h1 { font-size: clamp(3rem, 8vw, 7.5rem); line-height: 0.92; max-width: 11ch; }
-.hero .lead { margin-top: var(--space-lg); color: var(--color-ink); font-size: var(--text-lead); max-width: 30ch; }
-.acts { display: flex; flex-wrap: wrap; gap: var(--space-sm); margin-top: var(--space-xl); }
-.sheet { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--space-md) var(--space-sm); width: 100%; margin: 0; }
-.sheet figure { margin: 0; }
-.sheet img { width: 100%; aspect-ratio: 2 / 3; object-fit: cover; cursor: zoom-in; outline: 1px solid color-mix(in oklab, var(--color-ink) 8%, transparent); outline-offset: -1px; }
-.sheet figcaption { margin-top: var(--space-xs); font-size: var(--text-sm); color: var(--color-muted); }
-.sheet figure:nth-child(3n+2) { transform: translateY(var(--space-lg)); }
-@media (max-width: 60rem) {
-  .hero .container { grid-template-columns: minmax(0, 1fr); gap: var(--space-xl); min-height: 0; }
-  .sheet { display: flex; width: auto; min-width: 0; overflow-x: auto; scroll-snap-type: x mandatory; scroll-padding-inline: var(--gutter); margin-inline: calc(-1 * var(--gutter)); padding-inline: var(--gutter); gap: var(--space-xs); justify-self: stretch; }
-  .sheet figure { flex: 0 0 62%; scroll-snap-align: start; }
-  .sheet figure:nth-child(3n+2) { transform: none; }
-}
-
-/* portfolio */
-.head { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: var(--space-lg) var(--gap-columns); align-items: end; margin-bottom: var(--space-2xl); }
-.head .lead { color: var(--color-ink-2); }
-.chips { display: flex; flex-wrap: wrap; gap: var(--space-xs); justify-content: flex-end; }
-.chips button { min-height: 44px; padding: 0 var(--space-md); border: var(--rule-hair) solid var(--color-rule-2); border-radius: 0; background: none; color: var(--color-ink); font-size: var(--text-sm); cursor: pointer; transition: background-color var(--dur-short) var(--ease-out); }
-.chips button:hover { background: var(--color-paper-2); }
-.chips button[aria-pressed=true] { background: var(--color-ink); border-color: var(--color-ink); color: var(--color-paper); }
-.chips small { margin-left: var(--space-2xs); color: inherit; opacity: 0.7; }
-.wall { columns: 5 200px; column-gap: var(--space-xs); }
-.wall button { display: block; width: 100%; margin: 0 0 var(--space-xs); padding: 0; border: 0; background: var(--color-paper-2); cursor: zoom-in; break-inside: avoid; overflow: hidden; transition: opacity var(--dur-short) var(--ease-out); }
-.wall button:hover { opacity: 0.86; }
-.wall img { width: 100%; height: 100%; object-fit: cover; outline: 1px solid color-mix(in oklab, var(--color-ink) 8%, transparent); outline-offset: -1px; }
-.more { display: flex; justify-content: center; margin-top: var(--space-xl); }
-@media (max-width: 60rem) { .head { grid-template-columns: minmax(0, 1fr); } .chips { justify-content: flex-start; } }
-@media (max-width: 35rem) { .wall { columns: 2; column-gap: var(--space-2xs); } .wall button { margin-bottom: var(--space-2xs); } }
-
-/* packages as price rows */
-.pk { background: var(--color-paper-2); }
-.rows { list-style: none; margin: 0; padding: 0; border-top: var(--rule-heavy) solid var(--color-ink); }
-.row { display: grid; grid-template-columns: minmax(0, 4fr) minmax(0, 4fr) minmax(0, 2fr) minmax(0, 2fr); gap: var(--space-lg) var(--gap-columns); align-items: center; padding-block: var(--space-xl); border-bottom: var(--rule-hair) solid var(--color-rule-2); }
-.row h3 { font-size: var(--text-section); line-height: 1; }
-.row .dur { margin-top: var(--space-xs); color: var(--color-muted); }
-.row ul { list-style: none; margin: 0; padding: 0; display: grid; gap: var(--space-2xs); }
-.row li { padding-left: var(--space-md); position: relative; }
-.row li::before { content: ""; position: absolute; left: 0; top: 0.75em; width: 6px; height: 1px; background: var(--color-ink-2); }
-.price { font-family: var(--font-display); font-weight: 800; font-variation-settings: "wdth" 75, "opsz" 96; font-size: var(--text-display-s); line-height: 1; color: var(--color-ink); font-variant-numeric: lining-nums tabular-nums; white-space: nowrap; }
-.row .btn { justify-self: end; }
-.tag { display: inline-block; margin-top: var(--space-xs); padding: var(--space-3xs) var(--space-xs); background: var(--color-accent); color: var(--color-accent-ink); font-size: var(--text-sm); }
-.custom { display: grid; grid-template-columns: minmax(0, 8fr) minmax(0, 4fr); gap: var(--space-lg) var(--gap-columns); align-items: center; margin-top: var(--space-2xl); padding: var(--space-xl); background: var(--color-paper); border-top: var(--rule-hair) solid var(--color-rule-2); }
-.custom h3 { font-size: var(--text-xl); }
-.custom p { margin-top: var(--space-xs); }
-.custom .btn { justify-self: end; }
-.terms { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--space-lg) var(--gap-columns); margin-top: var(--space-2xl); }
-.terms div { border-top: var(--rule-hair) solid var(--color-rule-2); padding-top: var(--space-md); }
-.terms b { display: block; font-family: var(--font-display); font-weight: 800; font-variation-settings: "wdth" 75, "opsz" 48; font-size: var(--text-xl); line-height: 1.1; color: var(--color-ink); margin-bottom: var(--space-2xs); }
-@media (max-width: 60rem) {
-  .row { grid-template-columns: minmax(0, 1fr) auto; }
-  .row ul { grid-column: 1 / -1; }
-  .row .btn { grid-column: 1 / -1; justify-self: start; }
-  .custom, .terms { grid-template-columns: minmax(0, 1fr); }
-  .custom .btn { justify-self: start; }
-}
-
-/* how to book: a real ordered list */
-.steps { list-style: none; margin: 0; padding: 0; counter-reset: step; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: var(--space-2xl) var(--gap-columns); }
-.steps li { counter-increment: step; border-top: var(--rule-hair) solid var(--color-rule-2); padding-top: var(--space-md); }
-.steps li::before { content: counter(step); display: block; font-family: var(--font-display); font-weight: 800; font-variation-settings: "wdth" 75, "opsz" 96; font-size: clamp(4rem, 6vw, 6rem); line-height: 0.9; color: var(--color-ink); font-variant-numeric: lining-nums; }
-.steps h3 { margin: var(--space-md) 0 var(--space-xs); }
-@media (max-width: 60rem) { .steps { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
-@media (max-width: 35rem) { .steps { grid-template-columns: minmax(0, 1fr); gap: var(--space-xl); } }
-
-/* partners: the one ink band */
-.partner { background: var(--color-band); color: var(--color-band-mute); padding-block: var(--section-gap-s); }
-.partner h2 { color: var(--color-band-ink); }
-.partner .container { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: var(--space-2xl) var(--gap-columns); align-items: start; }
-.partner .lead { margin-top: var(--space-lg); color: var(--color-band-ink); }
-.pl { list-style: none; margin: 0 0 var(--space-xl); padding: 0; border-top: var(--rule-hair) solid var(--color-band-rule); }
-.pl li { padding-block: var(--space-sm); border-bottom: var(--rule-hair) solid var(--color-band-rule); font-family: var(--font-display); font-weight: 800; font-variation-settings: "wdth" 75, "opsz" 48; font-size: var(--text-xl); color: var(--color-band-ink); }
-.partner small { display: block; margin-top: var(--space-md); font-size: var(--text-sm); }
-.partner .btn:focus-visible { outline-color: var(--color-band-ink); }
-@media (max-width: 60rem) { .partner .container { grid-template-columns: minmax(0, 1fr); } }
-
-/* FAQ rows */
-.faq .container { display: grid; grid-template-columns: minmax(0, 4fr) minmax(0, 8fr); gap: var(--space-xl) var(--gap-columns); }
-.faq .side p { margin-top: var(--space-md); }
-details { border-top: var(--rule-hair) solid var(--color-rule-2); }
-details:last-child { border-bottom: var(--rule-hair) solid var(--color-rule-2); }
-summary { cursor: pointer; min-height: 64px; display: flex; align-items: center; justify-content: space-between; gap: var(--space-md); font-size: var(--text-lg); color: var(--color-ink); list-style: none; }
-summary::-webkit-details-marker { display: none; }
-summary::after { content: "+"; font-size: var(--text-xl); font-weight: 400; color: var(--color-ink); }
-details[open] summary::after { content: "\2212"; }
-summary:hover { color: var(--color-ink-2); }
-details p { margin: 0 0 var(--space-lg); }
-@media (max-width: 60rem) { .faq .container { grid-template-columns: minmax(0, 1fr); } }
-
-/* close and mast */
-.mast .opens { display: grid; grid-template-columns: minmax(0, 8fr) minmax(0, 4fr); gap: var(--space-lg) var(--gap-columns); align-items: end; }
-.mast .opens .btn { justify-self: end; }
-.mast { padding-block: var(--section-gap-s) var(--space-xl); }
-.mast .word { display: block; font-family: var(--font-display); font-weight: 800; font-variation-settings: "wdth" 75, "opsz" 96; font-size: clamp(3rem, 11.5vw, 11rem); line-height: 0.86; letter-spacing: -0.02em; color: var(--color-ink); margin-top: var(--space-3xl); }
-.mast .links { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: var(--space-md) var(--gap-columns); margin-top: var(--space-xl); padding-top: var(--space-md); border-top: var(--rule-hair) solid var(--color-rule-2); font-size: var(--text-sm); }
-.mast .links span, .mast .links a { display: block; }
-.mast .links .label { color: var(--color-muted); }
-@media (max-width: 60rem) { .mast .opens, .mast .links { grid-template-columns: minmax(0, 1fr); } .mast .opens .btn { justify-self: start; } }
-
-/* lightbox */
-.lb { position: fixed; inset: 0; z-index: var(--z-modal); background: var(--color-scrim); display: none; align-items: center; justify-content: center; }
-.lb.on { display: flex; }
-.lb img { max-width: calc(100% - 32px); max-height: calc(100dvh - 110px); object-fit: contain; }
-.lb button { display: grid; place-items: center; position: absolute; width: 48px; height: 48px; border: 0; border-radius: 0; background: var(--color-scrim-btn); color: var(--color-scrim-ink); font-size: var(--text-xl); cursor: pointer; transition: opacity var(--dur-short) var(--ease-out); }
-.lb button:hover { opacity: 0.8; }
-.lb button:focus-visible { outline-color: var(--color-scrim-ink); }
-.lb .x { top: var(--space-md); right: var(--space-md); } .lb .p { left: var(--space-md); top: 50%; } .lb .q { right: var(--space-md); top: 50%; }
-.lb .c { position: absolute; bottom: var(--space-md); left: var(--space-md); right: var(--space-md); text-align: center; color: var(--color-scrim-ink); font-family: var(--font-display); font-size: var(--text-sm); }
+/* VOICE everyday-elegant: a photo studio brand, the photos lead, text stays calm and readable
+   IDEA a Paris photo book: a varied wall of real sessions, metro-green covers
+   PICTURE a mosaic of six different clients in the first screen, then a mixed masonry wall
+   COLOUR white ground, near-black ink, metro green #1d4b3c for bands, WhatsApp green #1DA851 for every booking action
+   TYPE Plus Jakarta Sans throughout, 700-800 for titles
+   LAYOUT laptop: title band then six-photo row; phone: title, swipeable photos, WhatsApp button */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0f1311);--ink:light-dark(#141714,#eceee9);--mute:light-dark(#596059,#a7aea9);--line:light-dark(#e4e7e3,#262c28);--green:light-dark(#1d4b3c,#163a2f);--wa:#1DA851;--soft:light-dark(#f3f5f2,#171c19)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:76px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 "Plus Jakarta Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-weight:700;line-height:1.12;letter-spacing:-.025em;text-wrap:balance;margin:0}
+h2{font-size:clamp(30px,3.6vw,44px)}h3{font-size:21px;letter-spacing:-.01em}
+img{max-width:100%;display:block}a{color:inherit}
+.band{padding-block:clamp(40px,5vw,84px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+html[data-lang=id] [lang=en],html[data-lang=en] [lang=id]{display:none!important}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:48px;padding:0 22px;border-radius:999px;background:var(--wa);color:#fff;text-decoration:none;border:0;font:700 16px "Plus Jakarta Sans",sans-serif;cursor:pointer;white-space:nowrap}
+.btn:hover{background:#178f45}.btn svg{flex:none}
+a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid var(--wa);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
 </style>
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="wa" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.4.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.3 2.2 2.2 0 0 0 .1-1.3c0-.1-.2-.2-.4-.3Z"/></symbol></svg>
 
-<header class="top"><div class="container">
-  <a class="logo" href="#home">Ihza Paris Photographer</a>
+<style>
+.top{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.top .in{display:flex;align-items:center;gap:20px;min-height:66px;padding-inline:max(5vw,16px)}
+.logo{font-size:19px;font-weight:800;letter-spacing:-.02em;text-decoration:none;white-space:nowrap}
+.logo span{font-weight:500;color:var(--mute)}
+.nav{display:flex;gap:22px;margin-left:auto;flex-wrap:wrap}
+.nav a{text-decoration:none;font-size:15px;font-weight:500;color:var(--mute)}.nav a:hover{color:var(--ink)}
+.lang{display:flex;border:1px solid var(--line);border-radius:999px;overflow:hidden}
+.lang button{border:0;background:none;color:var(--mute);font:600 14px "Plus Jakarta Sans",sans-serif;min-width:44px;min-height:40px;cursor:pointer}
+.lang button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.top .btn{min-height:42px;padding:0 16px;font-size:15px}
+@media(max-width:920px){.nav{display:none}.lang{margin-left:auto}}
+@media(max-width:480px){.logo span,.top .btn b{display:none}.top .btn{width:44px;padding:0}}
+</style>
+<header class="top"><div class="in">
+  <a class="logo" href="#home">Ihza Paris <span>Photographer</span></a>
   <nav class="nav">
     <a href="#portfolio"><span lang="id">Portofolio</span><span lang="en">Portfolio</span></a>
     <a href="#paket"><span lang="id">Paket &amp; harga</span><span lang="en">Packages</span></a>
@@ -196,97 +65,180 @@ details p { margin: 0 0 var(--space-lg); }
     <a href="#faq">FAQ</a>
   </nav>
   <div class="lang" role="group" aria-label="Language"><button id="l-id" aria-pressed="true">ID</button><button id="l-en" aria-pressed="false">EN</button></div>
-  <a class="btn" href="https://wa.me/6285892861162" target="_blank" rel="noopener" aria-label="WhatsApp"><svg width="20" height="20" aria-hidden="true"><use href="#wa"/></svg><b>WhatsApp</b></a>
+  <a class="btn" href="https://wa.me/6285892861162" target="_blank" rel="noopener" aria-label="WhatsApp"><svg width="20" height="20"><use href="#wa"/></svg><b>WhatsApp</b></a>
 </div></header>
 
-<main>
-<section class="hero" id="home"><div class="container">
-  <div>
-    <h1><span lang="id">Difoto dan dipandu keliling Paris.</span><span lang="en">Photographed and guided around Paris.</span></h1>
-    <p class="lead"><span lang="id">Fotografer sekaligus pemandu kota. Semua foto RAW untukmu.</span><span lang="en">Photographers who also guide the city. Every RAW photo is yours.</span></p>
-    <div class="acts">
-      <a class="btn" href="https://wa.me/6285892861162" target="_blank" rel="noopener"><svg width="20" height="20" aria-hidden="true"><use href="#wa"/></svg><span lang="id">Cek tanggal via WhatsApp</span><span lang="en">Check a date on WhatsApp</span></a>
-      <a class="btn btn--quiet" href="#paket"><span lang="id">Paket mulai €90</span><span lang="en">Packages from €90</span></a>
+<style>
+.hero-head{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:clamp(20px,4vw,64px);align-items:end}
+.hero h1{font-size:clamp(36px,4.8vw,60px);line-height:1.06;letter-spacing:-.035em}
+.lead{font-size:17px;color:var(--mute);max-width:58ch;margin:0 0 22px}
+.facts{list-style:none;margin:30px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(9.5em,1fr));gap:14px 24px}
+.facts li{border-top:1px solid var(--line);padding-top:10px;font-size:14px;color:var(--mute)}
+.facts b{display:block;font-size:24px;font-weight:700;letter-spacing:-.02em;color:var(--ink);white-space:nowrap}
+.mosaic{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:8px;margin-top:clamp(28px,4vw,44px)}
+.mosaic figure{margin:0;position:relative;overflow:hidden;border-radius:4px}
+.mosaic img{width:100%;aspect-ratio:2/3;object-fit:cover;cursor:zoom-in;transition:transform .5s}
+.mosaic figure:hover img{transform:scale(1.04)}
+.mosaic figcaption{position:absolute;left:8px;bottom:8px;background:rgba(0,0,0,.55);color:#fff;font-size:13px;font-weight:500;padding:2px 9px;border-radius:999px}
+@media(max-width:1000px){.mosaic{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:700px){.hero-head{grid-template-columns:1fr}.mosaic{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;margin-inline:calc(-1*max(5vw,16px));padding-inline:max(5vw,16px)}.mosaic figure{flex:0 0 62%;scroll-snap-align:start}}
+</style>
+<section class="band hero" id="home" style="padding-bottom:0"><div class="wrap">
+  <div class="hero-head">
+    <h1><span lang="id">Foto di Paris, bersama fotografer yang juga pemandu kotanya.</span><span lang="en">Photos in Paris, with photographers who also guide the city.</span></h1>
+    <div>
+      <p class="lead"><span lang="id">Kami bawa kamu ke spot terbaik di jam yang tepat, mengarahkan pose dengan santai, dan kamu menerima semua foto RAW, bukan hanya hasil pilihan.</span><span lang="en">We take you to the best spots at the right time, guide your poses in a relaxed way, and you receive every RAW photo, not only a selection.</span></p>
+      <a class="btn" href="https://wa.me/6285892861162" target="_blank" rel="noopener"><svg width="20" height="20"><use href="#wa"/></svg><span lang="id">Cek tanggal via WhatsApp</span><span lang="en">Check a date on WhatsApp</span></a>
     </div>
   </div>
-  <div class="sheet" id="mosaic"></div>
+  <ul class="facts">
+    <li><b>€90</b><span lang="id">mulai, sesi 1 jam</span><span lang="en">from, 1-hour session</span></li>
+    <li><b>100% RAW</b><span lang="id">semua foto untuk kamu</span><span lang="en">every photo is yours</span></li>
+    <li><b>2×24 <span lang="id">jam</span><span lang="en">h</span></b><span lang="id">maksimal, RAW terkirim</span><span lang="en">at most, RAW delivered</span></li>
+    <li><b>ID · EN · FR</b><span lang="id">bahasa yang kami pakai</span><span lang="en">languages we speak</span></li>
+  </ul>
+  <div class="mosaic" id="mosaic"></div>
 </div></section>
 
-<section id="portfolio"><div class="container">
-  <div class="head">
+<style>
+.sec-head{display:flex;flex-wrap:wrap;gap:16px 32px;align-items:end;justify-content:space-between;margin-bottom:26px}
+.sec-head p{margin:8px 0 0;color:var(--mute);max-width:60ch}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips button{min-height:44px;padding:0 18px;border-radius:999px;border:1px solid var(--line);background:none;color:var(--ink);font:600 15px "Plus Jakarta Sans",sans-serif;cursor:pointer}
+.chips button[aria-pressed=true]{background:var(--green);border-color:var(--green);color:#fff}
+.chips small{font-weight:500;opacity:.7;margin-left:4px}
+.wall{columns:4 240px;column-gap:8px}
+.wall button{display:block;width:100%;margin:0 0 8px;padding:0;border:0;background:var(--soft);cursor:zoom-in;break-inside:avoid;border-radius:4px;overflow:hidden;position:relative}
+.wall img{width:100%;height:100%;object-fit:cover}
+.wall span.cap{position:absolute;left:8px;bottom:8px;background:rgba(0,0,0,.55);color:#fff;font-size:13px;font-weight:500;padding:2px 9px;border-radius:999px;opacity:0;transition:opacity .2s}
+.wall button:hover span.cap,.wall button:focus-visible span.cap{opacity:1}
+.more{display:flex;justify-content:center;margin-top:22px}
+.more button{min-height:48px;padding:0 26px;border-radius:999px;border:1px solid var(--ink);background:none;color:var(--ink);font:700 15px "Plus Jakarta Sans",sans-serif;cursor:pointer}
+@media(max-width:560px){.wall{columns:2;column-gap:6px}.wall button{margin-bottom:6px}}
+</style>
+<section class="band" id="portfolio"><div class="wrap">
+  <div class="sec-head">
     <div><h2><span lang="id">Portofolio</span><span lang="en">Portfolio</span></h2>
-    <p class="lead"><span lang="id">Sesi nyata bersama klien kami di Paris. Klik foto untuk memperbesar.</span><span lang="en">Real sessions with our clients in Paris. Tap a photo to enlarge it.</span></p></div>
+    <p><span lang="id">Sesi nyata bersama klien kami di Paris. Klik foto untuk memperbesar.</span><span lang="en">Real sessions with our clients in Paris. Tap a photo to enlarge it.</span></p></div>
     <div class="chips" id="chips"></div>
   </div>
   <div class="wall" id="wall"></div>
-  <div class="more"><button class="btn btn--quiet" id="more"><span lang="id">Lihat lebih banyak</span><span lang="en">Show more</span></button></div>
+  <div class="more"><button id="more"><span lang="id">Lihat lebih banyak</span><span lang="en">Show more</span></button></div>
 </div></section>
 
-<section class="pk" id="paket"><div class="container">
-  <div class="head">
-    <h2><span lang="id">Paket &amp; harga</span><span lang="en">Packages &amp; prices</span></h2>
-    <p class="lead"><span lang="id">Harga per sesi, bukan per orang. Semua paket termasuk seluruh foto RAW.</span><span lang="en">Prices are per session, not per person. Every package includes all RAW photos.</span></p>
-  </div>
-  <ul class="rows">
-    <li class="row">
-      <div><h3>Photo 1 <span lang="id">jam</span><span lang="en">hour</span></h3><p class="dur"><span lang="id">1 jam sesi foto</span><span lang="en">1-hour photo session</span></p></div>
+<style>
+.pk{background:var(--green);color:#fff}
+.pk h2{color:#fff}.pk .sec-head p{color:#cfe0d8}
+.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.card{background:#fff;color:#141714;border-radius:8px;padding:26px 24px;display:flex;flex-direction:column;position:relative}
+.card.best{box-shadow:0 0 0 3px #7fe0a4}
+.tag{position:absolute;top:-13px;left:22px;background:var(--wa);color:#fff;font-size:13px;font-weight:700;padding:4px 12px;border-radius:999px}
+.price{font-size:48px;font-weight:800;letter-spacing:-.04em;line-height:1;margin:14px 0 4px;white-space:nowrap}
+.dur{color:#596059;font-size:15px;margin:0 0 16px}
+.card ul{list-style:none;padding:0;margin:0 0 22px;display:grid;gap:9px;font-size:15px}
+.card li{padding-left:24px;position:relative}
+.card li::before{content:"";position:absolute;left:2px;top:.55em;width:10px;height:6px;border-left:2px solid #1d4b3c;border-bottom:2px solid #1d4b3c;transform:rotate(-45deg)}
+.card .btn{margin-top:auto}
+.custom{margin-top:16px;border:1px solid rgba(255,255,255,.28);border-radius:8px;padding:22px 24px;display:flex;flex-wrap:wrap;gap:14px 28px;align-items:center;justify-content:space-between}
+.custom h3{color:#fff}.custom p{margin:4px 0 0;color:#cfe0d8;max-width:62ch}
+.terms{display:grid;grid-template-columns:repeat(auto-fit,minmax(14em,1fr));gap:12px 28px;margin-top:28px;font-size:15px;color:#d5e4dc}
+.terms b{color:#fff;display:block;font-size:16px}
+@media(max-width:860px){.cards{grid-template-columns:1fr}}
+</style>
+<section class="band pk" id="paket"><div class="wrap">
+  <div class="sec-head"><div><h2><span lang="id">Paket &amp; harga</span><span lang="en">Packages &amp; prices</span></h2>
+  <p><span lang="id">Harga per sesi, bukan per orang. Semua paket termasuk seluruh foto RAW.</span><span lang="en">Prices are per session, not per person. Every package includes all RAW photos.</span></p></div></div>
+  <div class="cards">
+    <div class="card">
+      <h3>Photo 1 <span lang="id">jam</span><span lang="en">hour</span></h3>
+      <div class="price">€90</div><p class="dur"><span lang="id">1 jam sesi foto</span><span lang="en">1-hour photo session</span></p>
       <ul><li><span lang="id">15 foto edit pilihan kamu</span><span lang="en">15 edited photos of your choice</span></li><li><span lang="id">Semua foto RAW</span><span lang="en">All RAW photos</span></li><li><span lang="id">Satu spot ikonik, pas untuk sesi singkat</span><span lang="en">One iconic spot, ideal for a short session</span></li></ul>
-      <div class="price">€90</div>
-      <a class="btn" href="https://wa.me/6285892861162" target="_blank" rel="noopener"><svg width="20" height="20" aria-hidden="true"><use href="#wa"/></svg><span lang="id">Pilih paket ini</span><span lang="en">Choose this</span></a>
-    </li>
-    <li class="row">
-      <div><h3>Photo 2 <span lang="id">jam</span><span lang="en">hours</span></h3><p class="dur"><span lang="id">2 jam sesi foto</span><span lang="en">2-hour photo session</span></p></div>
+      <a class="btn" href="https://wa.me/6285892861162" target="_blank" rel="noopener"><svg width="20" height="20"><use href="#wa"/></svg><span lang="id">Pilih paket ini</span><span lang="en">Choose this</span></a>
+    </div>
+    <div class="card">
+      <h3>Photo 2 <span lang="id">jam</span><span lang="en">hours</span></h3>
+      <div class="price">€150</div><p class="dur"><span lang="id">2 jam sesi foto</span><span lang="en">2-hour photo session</span></p>
       <ul><li><span lang="id">20 foto edit pilihan kamu</span><span lang="en">20 edited photos of your choice</span></li><li><span lang="id">Semua foto RAW</span><span lang="en">All RAW photos</span></li><li><span lang="id">Waktu cukup untuk beberapa spot atau ganti outfit</span><span lang="en">Time for several spots or an outfit change</span></li></ul>
-      <div class="price">€150</div>
-      <a class="btn" href="https://wa.me/6285892861162" target="_blank" rel="noopener"><svg width="20" height="20" aria-hidden="true"><use href="#wa"/></svg><span lang="id">Pilih paket ini</span><span lang="en">Choose this</span></a>
-    </li>
-    <li class="row">
-      <div><h3>Guide + Photo</h3><p class="dur"><span lang="id">8 jam dipandu keliling Paris</span><span lang="en">8 hours guided around Paris</span></p><span class="tag">Best value</span></div>
+      <a class="btn" href="https://wa.me/6285892861162" target="_blank" rel="noopener"><svg width="20" height="20"><use href="#wa"/></svg><span lang="id">Pilih paket ini</span><span lang="en">Choose this</span></a>
+    </div>
+    <div class="card best">
+      <span class="tag">Best value</span>
+      <h3>Guide + Photo</h3>
+      <div class="price">€250</div><p class="dur"><span lang="id">8 jam dipandu keliling Paris</span><span lang="en">8 hours guided around Paris</span></p>
       <ul><li><span lang="id">Foto bebas sepanjang perjalanan</span><span lang="en">Photos throughout the whole day</span></li><li><span lang="id">15 foto edit pilihan kamu</span><span lang="en">15 edited photos of your choice</span></li><li><span lang="id">Semua foto RAW dari 8 jam</span><span lang="en">All RAW photos from the 8 hours</span></li><li><span lang="id">Rute, cerita dan tips kota dari pemandu</span><span lang="en">Route, stories and city tips from your guide</span></li></ul>
-      <div class="price">€250</div>
-      <a class="btn" href="https://wa.me/6285892861162" target="_blank" rel="noopener"><svg width="20" height="20" aria-hidden="true"><use href="#wa"/></svg><span lang="id">Pilih paket ini</span><span lang="en">Choose this</span></a>
-    </li>
-  </ul>
+      <a class="btn" href="https://wa.me/6285892861162" target="_blank" rel="noopener"><svg width="20" height="20"><use href="#wa"/></svg><span lang="id">Pilih paket ini</span><span lang="en">Choose this</span></a>
+    </div>
+  </div>
   <div class="custom">
     <div><h3><span lang="id">Wedding, acara, atau permintaan khusus?</span><span lang="en">Wedding, events or a special request?</span></h3>
     <p><span lang="id">Paket wedding, liputan acara, video, atau sesi di luar paket di atas bisa kami sesuaikan. Ceritakan kebutuhanmu di WhatsApp.</span><span lang="en">Wedding packages, event coverage, video or anything outside the packages above can be tailored. Tell us what you need on WhatsApp.</span></p></div>
-    <a class="btn" href="https://wa.me/6285892861162" target="_blank" rel="noopener"><svg width="20" height="20" aria-hidden="true"><use href="#wa"/></svg><span lang="id">Tanya via WhatsApp</span><span lang="en">Ask on WhatsApp</span></a>
+    <a class="btn" href="https://wa.me/6285892861162" target="_blank" rel="noopener"><svg width="20" height="20"><use href="#wa"/></svg><span lang="id">Tanya via WhatsApp</span><span lang="en">Ask on WhatsApp</span></a>
   </div>
   <div class="terms">
     <div><b>DP €20</b><span lang="id">Mengunci tanggal, dipotong dari total harga.</span><span lang="en">Secures your date, deducted from the total.</span></div>
     <div><b><span lang="id">Tanpa biaya transport</span><span lang="en">No transport fee</span></b><span lang="id">Harga di atas sudah termasuk.</span><span lang="en">Included in the prices above.</span></div>
-    <div><b><span lang="id">Tambahan €20 per jam</span><span lang="en">Extra €20 per hour</span></b><span lang="id">Untuk hal tak terduga atau permintaan di luar jam foto.</span><span lang="en">For the unexpected, or requests outside the photo time.</span></div>
+    <div><b><span lang="id">Tambahan €20 / jam</span><span lang="en">Extra €20 / hour</span></b><span lang="id">Untuk hal tak terduga atau permintaan di luar jam foto.</span><span lang="en">For the unexpected, or requests outside the photo time.</span></div>
   </div>
 </div></section>
 
-<section id="booking"><div class="container">
-  <div class="head"><h2><span lang="id">Cara booking</span><span lang="en">How to book</span></h2></div>
+<style>
+.steps{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
+.steps li{border-top:3px solid var(--green);padding-top:16px}
+.steps .n{display:grid;place-items:center;width:38px;height:38px;border-radius:50%;background:var(--green);color:#fff;font-weight:700}
+.steps h3{margin:14px 0 8px}
+.steps p{margin:0;color:var(--mute);font-size:15px}
+@media(max-width:860px){.steps{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){.steps{grid-template-columns:1fr}}
+</style>
+<section class="band" id="booking"><div class="wrap">
+  <div class="sec-head"><h2><span lang="id">Cara booking</span><span lang="en">How to book</span></h2></div>
   <ol class="steps">
-    <li><h3><span lang="id">Chat WhatsApp</span><span lang="en">Message on WhatsApp</span></h3><p><span lang="id">Kirim tanggal, jumlah orang, dan paket yang kamu mau. Kami cek jadwal dan bantu pilih spot.</span><span lang="en">Send your date, number of people and package. We check availability and help you choose spots.</span></p></li>
-    <li><h3><span lang="id">Bayar DP €20</span><span lang="en">Pay the €20 deposit</span></h3><p><span lang="id">Tanggal kamu terkunci. DP dipotong dari total, misalnya paket 1 jam tinggal €70.</span><span lang="en">Your date is secured. The deposit comes off the total, so a 1-hour package leaves €70.</span></p></li>
-    <li><h3><span lang="id">Hari H</span><span lang="en">Shoot day</span></h3><p><span lang="id">Kita bertemu di lokasi, fotografer mengarahkan pose. Sisa pembayaran dilunasi di hari H.</span><span lang="en">We meet on location and your photographer directs the poses. The balance is paid on the day.</span></p></li>
-    <li><h3><span lang="id">Terima foto</span><span lang="en">Get your photos</span></h3><p><span lang="id">Semua RAW maksimal 2×24 jam. Kamu pilih yang mau diedit, hasil edit jadi dalam 3 sampai 5 hari.</span><span lang="en">All RAW within 48 hours at most. You pick the ones to edit, finished in 3 to 5 days.</span></p></li>
+    <li><div class="n">1</div><h3><span lang="id">Chat WhatsApp</span><span lang="en">Message on WhatsApp</span></h3><p><span lang="id">Kirim tanggal, jumlah orang, dan paket yang kamu mau. Kami cek jadwal dan bantu pilih spot.</span><span lang="en">Send your date, number of people and package. We check availability and help you choose spots.</span></p></li>
+    <li><div class="n">2</div><h3><span lang="id">Bayar DP €20</span><span lang="en">Pay the €20 deposit</span></h3><p><span lang="id">Tanggal kamu terkunci. DP dipotong dari total, misalnya paket 1 jam tinggal €70.</span><span lang="en">Your date is secured. The deposit comes off the total, so a 1-hour package leaves €70.</span></p></li>
+    <li><div class="n">3</div><h3><span lang="id">Hari H</span><span lang="en">Shoot day</span></h3><p><span lang="id">Kita bertemu di lokasi, fotografer mengarahkan pose. Sisa pembayaran dilunasi di hari H.</span><span lang="en">We meet on location and your photographer directs the poses. The balance is paid on the day.</span></p></li>
+    <li><div class="n">4</div><h3><span lang="id">Terima foto</span><span lang="en">Get your photos</span></h3><p><span lang="id">Semua RAW maksimal 2×24 jam. Kamu pilih yang mau diedit, hasil edit jadi dalam 3–5 hari.</span><span lang="en">All RAW within 48 hours at most. You pick the ones to edit, finished in 3–5 days.</span></p></li>
   </ol>
 </div></section>
 
-<section class="partner" id="mitra"><div class="container">
+<style>
+.partner{background:var(--soft)}
+.partner .wrap{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:20px 48px;align-items:center}
+.partner p{color:var(--mute);margin:10px 0 0;max-width:62ch}
+.pl{list-style:none;margin:16px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:8px}
+.pl li{border:1px solid var(--line);background:var(--bg);border-radius:999px;padding:6px 14px;font-size:14px;font-weight:600}
+.partner .side{display:grid;gap:12px;justify-items:start}
+.partner .side small{color:var(--mute);font-size:14px}
+@media(max-width:760px){.partner .wrap{grid-template-columns:1fr}}
+</style>
+<section class="band partner" id="mitra"><div class="wrap">
   <div>
     <h2><span lang="id">Program kemitraan</span><span lang="en">Partner programme</span></h2>
-    <p class="lead"><span lang="id">Untuk travel agent, biro tour, wedding organizer, serta brand dan kreator konten. Tambahkan sesi foto atau Guide + Photo di Paris ke paket klien Anda, dengan margin yang Anda tentukan sendiri.</span><span lang="en">For travel agents, tour operators, wedding organizers, brands and content creators. Add a Paris photo session or Guide + Photo to your clients' packages, with a margin you set yourself.</span></p>
-  </div>
-  <div>
+    <p><span lang="id">Untuk travel agent, biro tour, wedding organizer, serta brand dan kreator konten. Tambahkan sesi foto atau Guide + Photo di Paris ke paket klien Anda, dengan margin yang Anda tentukan sendiri.</span><span lang="en">For travel agents, tour operators, wedding organizers, brands and content creators. Add a Paris photo session or Guide + Photo to your clients' packages, with a margin you set yourself.</span></p>
     <ul class="pl"><li>Travel agent</li><li><span lang="id">Biro tour</span><span lang="en">Tour operators</span></li><li>Wedding organizer</li><li><span lang="id">Brand &amp; kreator</span><span lang="en">Brands &amp; creators</span></li></ul>
-    <a class="btn" href="https://wa.me/6285892861162?text=Halo%2C%20saya%20tertarik%20dengan%20program%20kemitraan%20Ihza%20Paris%20Photographer" target="_blank" rel="noopener"><svg width="20" height="20" aria-hidden="true"><use href="#wa"/></svg><span lang="id">Minta proposal kemitraan</span><span lang="en">Request the partner proposal</span></a>
+  </div>
+  <div class="side">
+    <a class="btn" href="https://wa.me/6285892861162?text=Halo%2C%20saya%20tertarik%20dengan%20program%20kemitraan%20Ihza%20Paris%20Photographer" target="_blank" rel="noopener"><svg width="20" height="20"><use href="#wa"/></svg><span lang="id">Minta proposal kemitraan</span><span lang="en">Request the partner proposal</span></a>
     <small><span lang="id">Proposal dan harga mitra kami kirim langsung via WhatsApp.</span><span lang="en">We send the proposal and partner rates directly on WhatsApp.</span></small>
   </div>
 </div></section>
 
-<section class="faq" id="faq"><div class="container">
-  <div class="side"><h2>FAQ</h2><p><span lang="id">Belum terjawab? Tanya langsung di WhatsApp.</span><span lang="en">Still curious? Just ask on WhatsApp.</span></p></div>
+<style>
+.faqwrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:32px}
+details{border-top:1px solid var(--line);padding:4px 0}
+details:last-child{border-bottom:1px solid var(--line)}
+summary{cursor:pointer;min-height:54px;display:flex;align-items:center;justify-content:space-between;gap:16px;font-weight:600;list-style:none}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font-size:24px;font-weight:400;color:var(--green)}
+details[open] summary::after{content:"–"}
+details p{margin:0 0 16px;color:var(--mute);max-width:62ch}
+@media(max-width:760px){.faqwrap{grid-template-columns:1fr;gap:12px}}
+</style>
+<section class="band" id="faq"><div class="wrap faqwrap">
+  <div><h2>FAQ</h2><p style="color:var(--mute)"><span lang="id">Belum terjawab? Tanya langsung di WhatsApp.</span><span lang="en">Still curious? Just ask on WhatsApp.</span></p></div>
   <div>
     <details open><summary><span lang="id">Bagaimana kalau hujan?</span><span lang="en">What if it rains?</span></summary><p><span lang="id">Kita lihat situasinya bersama. Kita bisa menunggu hujan reda, atau pindah ke tanggal lain. Semuanya bisa disesuaikan.</span><span lang="en">We look at the situation together. We can wait for the rain to pass or move to another date. It can all be adjusted.</span></p></details>
     <details><summary><span lang="id">Bagaimana kalau saya membatalkan?</span><span lang="en">What if I cancel?</span></summary><p><span lang="id">Jika pembatalan dari pihak klien, DP €20 hangus.</span><span lang="en">If the client cancels, the €20 deposit is not refunded.</span></p></details>
-    <details><summary><span lang="id">Kapan foto saya jadi?</span><span lang="en">When do I get my photos?</span></summary><p><span lang="id">Semua foto RAW dikirim maksimal 2×24 jam setelah sesi. Setelah kamu memilih, foto edit selesai dalam 3 sampai 5 hari.</span><span lang="en">All RAW photos are sent within 48 hours of the session at most. Once you choose, edited photos are ready in 3 to 5 days.</span></p></details>
+    <details><summary><span lang="id">Kapan foto saya jadi?</span><span lang="en">When do I get my photos?</span></summary><p><span lang="id">Semua foto RAW dikirim maksimal 2×24 jam setelah sesi. Setelah kamu memilih, foto edit selesai dalam 3–5 hari.</span><span lang="en">All RAW photos are sent within 48 hours of the session at most. Once you choose, edited photos are ready in 3–5 days.</span></p></details>
     <details><summary><span lang="id">Kenapa saya dapat semua RAW?</span><span lang="en">Why do I get all the RAW files?</span></summary><p><span lang="id">Supaya kamu yang memilih foto favoritmu sendiri untuk diedit, dan tidak ada momen yang hilang.</span><span lang="en">So you choose your own favourites for editing, and no moment is left out.</span></p></details>
     <details><summary><span lang="id">Ada biaya tambahan?</span><span lang="en">Are there extra costs?</span></summary><p><span lang="id">Tidak ada biaya transport. Untuk hal tak terduga atau permintaan di luar jam foto, biayanya €20 per jam kerja.</span><span lang="en">There is no transport fee. For the unexpected, or requests outside the photo time, it is €20 per working hour.</span></p></details>
     <details><summary><span lang="id">Ada paket wedding atau acara?</span><span lang="en">Do you cover weddings or events?</span></summary><p><span lang="id">Ada. Paket wedding, liputan acara, dan permintaan di luar paket kami sesuaikan dengan kebutuhanmu. Tanyakan lewat WhatsApp.</span><span lang="en">Yes. Wedding packages, event coverage and anything outside our packages are tailored to you. Ask us on WhatsApp.</span></p></details>
@@ -295,23 +247,31 @@ details p { margin: 0 0 var(--space-lg); }
   </div>
 </div></section>
 
-</main>
+<style>
+.cta{background:var(--green);color:#fff}
+.cta .wrap{display:flex;flex-wrap:wrap;gap:20px 40px;align-items:center;justify-content:space-between}
+.cta h2{color:#fff;max-width:18ch}
+.cta p{margin:8px 0 0;color:#cfe0d8}
+.cta a.ig{color:#fff;font-weight:600}
+footer{padding:22px max(5vw,16px);font-size:14px;color:var(--mute);display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between}
+</style>
+<section class="band cta"><div class="wrap">
+  <div><h2><span lang="id">Siap foto di Paris?</span><span lang="en">Ready for your Paris photos?</span></h2>
+  <p>WhatsApp <span style="white-space:nowrap">+62 858-9286-1162</span> &nbsp;·&nbsp; <a class="ig" href="https://www.instagram.com/ihzaparis.photographer/" target="_blank" rel="noopener">@ihzaparis.photographer</a></p>
+  <p><span lang="id">Review klien ada di highlight "Review" Instagram kami.</span><span lang="en">Client reviews are in our Instagram "Review" highlight.</span></p></div>
+  <a class="btn" href="https://wa.me/6285892861162" target="_blank" rel="noopener"><svg width="20" height="20"><use href="#wa"/></svg><span lang="id">Chat sekarang</span><span lang="en">Message us</span></a>
+</div></section>
+<footer><span>© 2026 Ihza Paris Photographer</span><span><span lang="id">Paris, Prancis · Foto &amp; video</span><span lang="en">Paris, France · Photo &amp; video</span></span></footer>
 
-<footer class="mast"><div class="container">
-  <div class="opens">
-    <h2><span lang="id">Siap foto di Paris?</span><span lang="en">Ready for your Paris photos?</span></h2>
-    <a class="btn" href="https://wa.me/6285892861162" target="_blank" rel="noopener"><svg width="20" height="20" aria-hidden="true"><use href="#wa"/></svg><span lang="id">Chat sekarang</span><span lang="en">Message us</span></a>
-  </div>
-  <span class="word" aria-hidden="true">Ihza Paris Photographer</span>
-  <div class="links">
-    <div><span class="label">WhatsApp</span><a href="https://wa.me/6285892861162" target="_blank" rel="noopener" style="white-space:nowrap">+62 858-9286-1162</a></div>
-    <div><span class="label">Instagram</span><a class="ig" href="https://www.instagram.com/ihzaparis.photographer/" target="_blank" rel="noopener">@ihzaparis.photographer</a></div>
-    <div><span class="label"><span lang="id">Review klien</span><span lang="en">Client reviews</span></span><span><span lang="id">Ada di highlight “Review” Instagram kami.</span><span lang="en">In our Instagram “Review” highlight.</span></span></div>
-    <div><span class="label">© 2026 Ihza Paris Photographer</span><span><span lang="id">Paris, Prancis</span><span lang="en">Paris, France</span></span><span><span lang="id">Foto &amp; video</span><span lang="en">Photo &amp; video</span></span></div>
-  </div>
-</div></footer>
-
-<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Photo"><img id="lbi" src="t/night-09024.jpg" loading="lazy" alt=""><button class="x" id="lbx" aria-label="Close"><svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><path d="M4 4l12 12M16 4L4 16" stroke="currentColor" stroke-width="1.6" fill="none"/></svg></button><button class="p" id="lbp" aria-label="Previous"><svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><path d="M12.5 4l-6 6 6 6" stroke="currentColor" stroke-width="1.6" fill="none"/></svg></button><button class="q" id="lbn" aria-label="Next"><svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><path d="M7.5 4l6 6-6 6" stroke="currentColor" stroke-width="1.6" fill="none"/></svg></button><div class="c" id="lbc"></div></div>
+<style>
+.lb{position:fixed;inset:0;z-index:50;background:rgba(8,10,9,.95);display:none;align-items:center;justify-content:center}
+.lb.on{display:flex}
+.lb img{max-width:calc(100vw - 32px);max-height:calc(100vh - 110px);object-fit:contain}
+.lb button{position:absolute;width:48px;height:48px;border-radius:50%;border:0;background:rgba(255,255,255,.14);color:#fff;font-size:22px;cursor:pointer}
+.lb .x{top:14px;right:14px}.lb .p{left:14px;top:50%}.lb .q{right:14px;top:50%}
+.lb .c{position:absolute;bottom:18px;left:16px;right:16px;text-align:center;color:#d6dbd7;font-size:14px}
+</style>
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Photo"><img id="lbi" alt=""><button class="x" id="lbx" aria-label="Close">✕</button><button class="p" id="lbp" aria-label="Previous">‹</button><button class="q" id="lbn" aria-label="Next">›</button><div class="c" id="lbc"></div></div>
 
 <script>
 {
@@ -348,7 +308,7 @@ render();
 $("#more").onclick=()=>{shown+=32;render()};
 $("#chips").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;cat=b.dataset.c;shown=32;document.querySelectorAll("#chips button").forEach(x=>x.setAttribute("aria-pressed",x===b));render()});
 let cur=[],ci=0;
-const show=()=>{const x=cur[ci];$("#lbi").src="img/"+x.f+".jpg";$("#lbc").textContent=(lang==="en"?x.en:x.id)+", "+x.w+"   "+(ci+1)+"/"+cur.length};
+const show=()=>{const x=cur[ci];$("#lbi").src="img/"+x.f+".jpg";$("#lbc").textContent=(lang==="en"?x.en:x.id)+" · "+x.w+" · "+(ci+1)+"/"+cur.length};
 const open=(arr,i)=>{cur=arr;ci=i;show();$("#lb").classList.add("on");$("#lbx").focus()};
 const close=()=>$("#lb").classList.remove("on");
 const step=d=>{ci=(ci+d+cur.length)%cur.length;show()};

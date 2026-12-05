@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="id" data-lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ihza Paris Photographer</title>
+<link rel="artifact-thumbnail" href="thumb.jpg">
+<meta property="og:title" content="Ihza Paris Photographer">
+<meta property="og:description" content="Foto & pemandu wisata di Paris. Mulai €90, semua foto RAW.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE everyday-elegant: a photo studio brand, the photos lead, text stays calm and readable
+   IDEA a Paris photo book: a varied wall of real sessions, metro-green covers
+   PICTURE a mosaic of six different clients in the first screen, then a mixed masonry wall
+   COLOUR white ground, near-black ink, metro green #1d4b3c for bands, WhatsApp green #1DA851 for every booking action
+   TYPE Plus Jakarta Sans throughout, 700-800 for titles
+   LAYOUT laptop: title band then six-photo row; phone: title, swipeable photos, WhatsApp button */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0f1311);--ink:light-dark(#141714,#eceee9);--mute:light-dark(#596059,#a7aea9);--line:light-dark(#e4e7e3,#262c28);--green:light-dark(#1d4b3c,#163a2f);--wa:#1DA851;--soft:light-dark(#f3f5f2,#171c19)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:76px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 "Plus Jakarta Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-weight:700;line-height:1.12;letter-spacing:-.025em;text-wrap:balance;margin:0}
+h2{font-size:clamp(30px,3.6vw,44px)}h3{font-size:21px;letter-spacing:-.01em}
+img{max-width:100%;display:block}a{color:inherit}
+.band{padding-block:clamp(40px,5vw,84px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+html[data-lang=id] [lang=en],html[data-lang=en] [lang=id]{display:none!important}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:48px;padding:0 22px;border-radius:999px;background:var(--wa);color:#fff;text-decoration:none;border:0;font:700 16px "Plus Jakarta Sans",sans-serif;cursor:pointer;white-space:nowrap}
+.btn:hover{background:#178f45}.btn svg{flex:none}
+a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid var(--wa);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="wa" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.4.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.3 2.2 2.2 0 0 0 .1-1.3c0-.1-.2-.2-.4-.3Z"/></symbol></svg>
+
+<style>
+.top{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.top .in{display:flex;align-items:center;gap:20px;min-height:66px;padding-inline:max(5vw,16px)}
+.logo{font-size:19px;font-weight:800;letter-spacing:-.02em;text-decoration:none;white-space:nowrap}
+.logo span{font-weight:500;color:var(--mute)}
+.nav{display:flex;gap:22px;margin-left:auto;flex-wrap:wrap}
+.nav a{text-decoration:none;font-size:15px;font-weight:500;color:var(--mute)}.nav a:hover{color:var(--ink)}
+.lang{display:flex;border:1px solid var(--line);border-radius:999px;overflow:hidden}
+.lang button{border:0;background:none;color:var(--mute);font:600 14px "Plus Jakarta Sans",sans-serif;min-width:44px;min-height:40px;cursor:pointer}
+.lang button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.top .btn{min-height:42px;padding:0 16px;font-size:15px}
+@media(max-width:920px){.nav{display:none}.lang{margin-left:auto}}
+@media(max-width:480px){.logo span,.top .btn b{display:none}.top .btn{width:44px;padding:0}}
+</style>
+<header class="top"><div class="in">
+  <a class="logo" href="#home">Ihza Paris <span>Photographer</span></a>
+  <nav class="nav">
+    <a href="#portfolio"><span lang="id">Portofolio</span><span lang="en">Portfolio</span></a>
+    <a href="#paket"><span lang="id">Paket &amp; harga</span><span lang="en">Packages</span></a>
+    <a href="#booking"><span lang="id">Cara booking</span><span lang="en">How to book</span></a>
+    <a href="#mitra"><span lang="id">Kemitraan</span><span lang="en">Partners</span></a>
+    <a href="#faq">FAQ</a>
+  </nav>
+  <div class="lang" role="group" aria-label="Language"><button id="l-id" aria-pressed="true">ID</button><button id="l-en" aria-pressed="false">EN</button></div>
+  <a class="btn" href="https://wa.me/6285892861162" target="_blank" rel="noopener" aria-label="WhatsApp"><svg width="20" height="20"><use href="#wa"/></svg><b>WhatsApp</b></a>
+</div></header>
+
+<style>
+.hero-head{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:clamp(20px,4vw,64px);align-items:end}
+.hero h1{font-size:clamp(36px,4.8vw,60px);line-height:1.06;letter-spacing:-.035em}
+.lead{font-size:17px;color:var(--mute);max-width:58ch;margin:0 0 22px}
+.facts{list-style:none;margin:30px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(9.5em,1fr));gap:14px 24px}
+.facts li{border-top:1px solid var(--line);padding-top:10px;font-size:14px;color:var(--mute)}
+.facts b{display:block;font-size:24px;font-weight:700;letter-spacing:-.02em;color:var(--ink);white-space:nowrap}
+.mosaic{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:8px;margin-top:clamp(28px,4vw,44px)}
+.mosaic figure{margin:0;position:relative;overflow:hidden;border-radius:4px}
+.mosaic img{width:100%;aspect-ratio:2/3;object-fit:cover;cursor:zoom-in;transition:transform .5s}
+.mosaic figure:hover img{transform:scale(1.04)}
+.mosaic figcaption{position:absolute;left:8px;bottom:8px;background:rgba(0,0,0,.55);color:#fff;font-size:13px;font-weight:500;padding:2px 9px;border-radius:999px}
+@media(max-width:1000px){.mosaic{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:700px){.hero-head{grid-template-columns:1fr}.mosaic{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;margin-inline:calc(-1*max(5vw,16px));padding-inline:max(5vw,16px)}.mosaic figure{flex:0 0 62%;scroll-snap-align:start}}
+</style>
+<section class="band hero" id="home" style="padding-bottom:0"><div class="wrap">
+  <div class="hero-head">
+    <h1><span lang="id">Foto di Paris, bersama fotografer yang juga pemandu kotanya.</span><span lang="en">Photos in Paris, with photographers who also guide the city.</span></h1>
+    <div>
+      <p class="lead"><span lang="id">Kami bawa kamu ke spot terbaik di jam yang tepat, mengarahkan pose dengan santai, dan kamu menerima semua foto RAW, bukan hanya hasil pilihan.</span><span lang="en">We take you to the best spots at the right time, guide your poses in a relaxed way, and you receive every RAW photo, not only a selection.</span></p>
+      <a class="btn" href="https://wa.me/6285892861162" target="_blank" rel="noopener"><svg width="20" height="20"><use href="#wa"/></svg><span lang="id">Cek tanggal via WhatsApp</span><span lang="en">Check a date on WhatsApp</span></a>
+    </div>
+  </div>
+  <ul class="facts">
+    <li><b>€90</b><span lang="id">mulai, sesi 1 jam</span><span lang="en">from, 1-hour session</span></li>
+    <li><b>100% RAW</b><span lang="id">semua foto untuk kamu</span><span lang="en">every photo is yours</span></li>
+    <li><b>2×24 <span lang="id">jam</span><span lang="en">h</span></b><span lang="id">maksimal, RAW terkirim</span><span lang="en">at most, RAW delivered</span></li>
+    <li><b>ID · EN · FR</b><span lang="id">bahasa yang kami pakai</span><span lang="en">languages we speak</span></li>
+  </ul>
+  <div class="mosaic" id="mosaic"></div>
+</div></section>
+
+<style>
+.sec-head{display:flex;flex-wrap:wrap;gap:16px 32px;align-items:end;justify-content:space-between;margin-bottom:26px}
+.sec-head p{margin:8px 0 0;color:var(--mute);max-width:60ch}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips button{min-height:44px;padding:0 18px;border-radius:999px;border:1px solid var(--line);background:none;color:var(--ink);font:600 15px "Plus Jakarta Sans",sans-serif;cursor:pointer}
+.chips button[aria-pressed=true]{background:var(--green);border-color:var(--green);color:#fff}
+.chips small{font-weight:500;opacity:.7;margin-left:4px}
+.wall{columns:4 240px;column-gap:8px}
+.wall button{display:block;width:100%;margin:0 0 8px;padding:0;border:0;background:var(--soft);cursor:zoom-in;break-inside:avoid;border-radius:4px;overflow:hidden;position:relative}
+.wall img{width:100%;height:100%;object-fit:cover}
+.wall span.cap{position:absolute;left:8px;bottom:8px;background:rgba(0,0,0,.55);color:#fff;font-size:13px;font-weight:500;padding:2px 9px;border-radius:999px;opacity:0;transition:opacity .2s}
+.wall button:hover span.cap,.wall button:focus-visible span.cap{opacity:1}
+.more{display:flex;justify-content:center;margin-top:22px}
+.more button{min-height:48px;padding:0 26px;border-radius:999px;border:1px solid var(--ink);background:none;color:var(--ink);font:700 15px "Plus Jakarta Sans",sans-serif;cursor:pointer}
+@media(max-width:560px){.wall{columns:2;column-gap:6px}.wall button{margin-bottom:6px}}
+</style>
+<section class="band" id="portfolio"><div class="wrap">
+  <div class="sec-head">
+    <div><h2><span lang="id">Portofolio</span><span lang="en">Portfolio</span></h2>
+    <p><span lang="id">Sesi nyata bersama klien kami di Paris. Klik foto untuk memperbesar.</span><span lang="en">Real sessions with our clients in Paris. Tap a photo to enlarge it.</span></p></div>
+    <div class="chips" id="chips"></div>
+  </div>
+  <div class="wall" id="wall"></div>
+  <div class="more"><button id="more"><span lang="id">Lihat lebih banyak</span><span lang="en">Show more</span></button></div>
+</div></section>
+
+<style>
+.pk{background:var(--green);color:#fff}
+.pk h2{color:#fff}.pk .sec-head p{color:#cfe0d8}
+.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.card{background:#fff;color:#141714;border-radius:8px;padding:26px 24px;display:flex;flex-direction:column;position:relative}
+.card.best{box-shadow:0 0 0 3px #7fe0a4}
+.tag{position:absolute;top:-13px;left:22px;background:var(--wa);color:#fff;font-size:13px;font-weight:700;padding:4px 12px;border-radius:999px}
+.price{font-size:48px;font-weight:800;letter-spacing:-.04em;line-height:1;margin:14px 0 4px;white-space:nowrap}
+.dur{color:#596059;font-size:15px;margin:0 0 16px}
+.card ul{list-style:none;padding:0;margin:0 0 22px;display:grid;gap:9px;font-size:15px}
+.card li{padding-left:24px;position:relative}
+.card li::before{content:"";position:absolute;left:2px;top:.55em;width:10px;height:6px;border-left:2px solid #1d4b3c;border-bottom:2px solid #1d4b3c;transform:rotate(-45deg)}
+.card .btn{margin-top:auto}
+.custom{margin-top:16px;border:1px solid rgba(255,255,255,.28);border-radius:8px;padding:22px 24px;display:flex;flex-wrap:wrap;gap:14px 28px;align-items:center;justify-content:space-between}
+.custom h3{color:#fff}.custom p{margin:4px 0 0;color:#cfe0d8;max-width:62ch}
+.terms{display:grid;grid-template-columns:repeat(auto-fit,minmax(14em,1fr));gap:12px 28px;margin-top:28px;font-size:15px;color:#d5e4dc}
+.terms b{color:#fff;display:block;font-size:16px}
+@media(max-width:860px){.cards{grid-template-columns:1fr}}
+</style>
+<section class="band pk" id="paket"><div class="wrap">
+  <div class="sec-head"><div><h2><span lang="id">Paket &amp; harga</span><span lang="en">Packages &amp; prices</span></h2>
+  <p><span lang="id">Harga per sesi, bukan per orang. Semua paket termasuk seluruh foto RAW.</span><span lang="en">Prices are per session, not per person. Every package includes all RAW photos.</span></p></div></div>
+  <div class="cards">
+    <div class="card">
+      <h3>Photo 1 <span lang="id">jam</span><span lang="en">hour</span></h3>
+      <div class="price">€90</div><p class="dur"><span lang="id">1 jam sesi foto</span><span lang="en">1-hour photo session</span></p>
+      <ul><li><span lang="id">15 foto edit pilihan kamu</span><span lang="en">15 edited photos of your choice</span></li><li><span lang="id">Semua foto RAW</span><span lang="en">All RAW photos</span></li><li><span lang="id">Satu spot ikonik, pas untuk sesi singkat</span><span lang="en">One iconic spot, ideal for a short session</span></li></ul>
+      <a class="btn" href="https://wa.me/6285892861162" target="_blank" rel="noopener"><svg width="20" height="20"><use href="#wa"/></svg><span lang="id">Pilih paket ini</span><span lang="en">Choose this</span></a>
+    </div>
+    <div class="card">
+      <h3>Photo 2 <span lang="id">jam</span><span lang="en">hours</span></h3>
+      <div class="price">€150</div><p class="dur"><span lang="id">2 jam sesi foto</span><span lang="en">2-hour photo session</span></p>
+      <ul><li><span lang="id">20 foto edit pilihan kamu</span><span lang="en">20 edited photos of your choice</span></li><li><span lang="id">Semua foto RAW</span><span lang="en">All RAW photos</span></li><li><span lang="id">Waktu cukup untuk beberapa spot atau ganti outfit</span><span lang="en">Time for several spots or an outfit change</span></li></ul>
+      <a class="btn" href="https://wa.me/6285892861162" target="_blank" rel="noopener"><svg width="20" height="20"><use href="#wa"/></svg><span lang="id">Pilih paket ini</span><span lang="en">Choose this</span></a>
+    </div>
+    <div class="card best">
+      <span class="tag">Best value</span>
+      <h3>Guide + Photo</h3>
+      <div class="price">€250</div><p class="dur"><span lang="id">8 jam dipandu keliling Paris</span><span lang="en">8 hours guided around Paris</span></p>
+      <ul><li><span lang="id">Foto bebas sepanjang perjalanan</span><span lang="en">Photos throughout the whole day</span></li><li><span lang="id">15 foto edit pilihan kamu</span><span lang="en">15 edited photos of your choice</span></li><li><span lang="id">Semua foto RAW dari 8 jam</span><span lang="en">All RAW photos from the 8 hours</span></li><li><span lang="id">Rute, cerita dan tips kota dari pemandu</span><span lang="en">Route, stories and city tips from your guide</span></li></ul>
+      <a class="btn" href="https://wa.me/6285892861162" target="_blank" rel="noopener"><svg width="20" height="20"><use href="#wa"/></svg><span lang="id">Pilih paket ini</span><span lang="en">Choose this</span></a>
+    </div>
+  </div>
+  <div class="custom">
+    <div><h3><span lang="id">Wedding, acara, atau permintaan khusus?</span><span lang="en">Wedding, events or a special request?</span></h3>
+    <p><span lang="id">Paket wedding, liputan acara, video, atau sesi di luar paket di atas bisa kami sesuaikan. Ceritakan kebutuhanmu di WhatsApp.</span><span lang="en">Wedding packages, event coverage, video or anything outside the packages above can be tailored. Tell us what you need on WhatsApp.</span></p></div>
+    <a class="btn" href="https://wa.me/6285892861162" target="_blank" rel="noopener"><svg width="20" height="20"><use href="#wa"/></svg><span lang="id">Tanya via WhatsApp</span><span lang="en">Ask on WhatsApp</span></a>
+  </div>
+  <div class="terms">
+    <div><b>DP €20</b><span lang="id">Mengunci tanggal, dipotong dari total harga.</span><span lang="en">Secures your date, deducted from the total.</span></div>
+    <div><b><span lang="id">Tanpa biaya transport</span><span lang="en">No transport fee</span></b><span lang="id">Harga di atas sudah termasuk.</span><span lang="en">Included in the prices above.</span></div>
+    <div><b><span lang="id">Tambahan €20 / jam</span><span lang="en">Extra €20 / hour</span></b><span lang="id">Untuk hal tak terduga atau permintaan di luar jam foto.</span><span lang="en">For the unexpected, or requests outside the photo time.</span></div>
+  </div>
+</div></section>
+
+<style>
+.steps{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
+.steps li{border-top:3px solid var(--green);padding-top:16px}
+.steps .n{display:grid;place-items:center;width:38px;height:38px;border-radius:50%;background:var(--green);color:#fff;font-weight:700}
+.steps h3{margin:14px 0 8px}
+.steps p{margin:0;color:var(--mute);font-size:15px}
+@media(max-width:860px){.steps{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){.steps{grid-template-columns:1fr}}
+</style>
+<section class="band" id="booking"><div class="wrap">
+  <div class="sec-head"><h2><span lang="id">Cara booking</span><span lang="en">How to book</span></h2></div>
+  <ol class="steps">
+    <li><div class="n">1</div><h3><span lang="id">Chat WhatsApp</span><span lang="en">Message on WhatsApp</span></h3><p><span lang="id">Kirim tanggal, jumlah orang, dan paket yang kamu mau. Kami cek jadwal dan bantu pilih spot.</span><span lang="en">Send your date, number of people and package. We check availability and help you choose spots.</span></p></li>
+    <li><div class="n">2</div><h3><span lang="id">Bayar DP €20</span><span lang="en">Pay the €20 deposit</span></h3><p><span lang="id">Tanggal kamu terkunci. DP dipotong dari total, misalnya paket 1 jam tinggal €70.</span><span lang="en">Your date is secured. The deposit comes off the total, so a 1-hour package leaves €70.</span></p></li>
+    <li><div class="n">3</div><h3><span lang="id">Hari H</span><span lang="en">Shoot day</span></h3><p><span lang="id">Kita bertemu di lokasi, fotografer mengarahkan pose. Sisa pembayaran dilunasi di hari H.</span><span lang="en">We meet on location and your photographer directs the poses. The balance is paid on the day.</span></p></li>
+    <li><div class="n">4</div><h3><span lang="id">Terima foto</span><span lang="en">Get your photos</span></h3><p><span lang="id">Semua RAW maksimal 2×24 jam. Kamu pilih yang mau diedit, hasil edit jadi dalam 3–5 hari.</span><span lang="en">All RAW within 48 hours at most. You pick the ones to edit, finished in 3–5 days.</span></p></li>
+  </ol>
+</div></section>
+
+<style>
+.partner{background:var(--soft)}
+.partner .wrap{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:20px 48px;align-items:center}
+.partner p{color:var(--mute);margin:10px 0 0;max-width:62ch}
+.pl{list-style:none;margin:16px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:8px}
+.pl li{border:1px solid var(--line);background:var(--bg);border-radius:999px;padding:6px 14px;font-size:14px;font-weight:600}
+.partner .side{display:grid;gap:12px;justify-items:start}
+.partner .side small{color:var(--mute);font-size:14px}
+@media(max-width:760px){.partner .wrap{grid-template-columns:1fr}}
+</style>
+<section class="band partner" id="mitra"><div class="wrap">
+  <div>
+    <h2><span lang="id">Program kemitraan</span><span lang="en">Partner programme</span></h2>
+    <p><span lang="id">Untuk travel agent, biro tour, wedding organizer, serta brand dan kreator konten. Tambahkan sesi foto atau Guide + Photo di Paris ke paket klien Anda, dengan margin yang Anda tentukan sendiri.</span><span lang="en">For travel agents, tour operators, wedding organizers, brands and content creators. Add a Paris photo session or Guide + Photo to your clients' packages, with a margin you set yourself.</span></p>
+    <ul class="pl"><li>Travel agent</li><li><span lang="id">Biro tour</span><span lang="en">Tour operators</span></li><li>Wedding organizer</li><li><span lang="id">Brand &amp; kreator</span><span lang="en">Brands &amp; creators</span></li></ul>
+  </div>
+  <div class="side">
+    <a class="btn" href="https://wa.me/6285892861162?text=Halo%2C%20saya%20tertarik%20dengan%20program%20kemitraan%20Ihza%20Paris%20Photographer" target="_blank" rel="noopener"><svg width="20" height="20"><use href="#wa"/></svg><span lang="id">Minta proposal kemitraan</span><span lang="en">Request the partner proposal</span></a>
+    <small><span lang="id">Proposal dan harga mitra kami kirim langsung via WhatsApp.</span><span lang="en">We send the proposal and partner rates directly on WhatsApp.</span></small>
+  </div>
+</div></section>
+
+<style>
+.faqwrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:32px}
+details{border-top:1px solid var(--line);padding:4px 0}
+details:last-child{border-bottom:1px solid var(--line)}
+summary{cursor:pointer;min-height:54px;display:flex;align-items:center;justify-content:space-between;gap:16px;font-weight:600;list-style:none}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font-size:24px;font-weight:400;color:var(--green)}
+details[open] summary::after{content:"–"}
+details p{margin:0 0 16px;color:var(--mute);max-width:62ch}
+@media(max-width:760px){.faqwrap{grid-template-columns:1fr;gap:12px}}
+</style>
+<section class="band" id="faq"><div class="wrap faqwrap">
+  <div><h2>FAQ</h2><p style="color:var(--mute)"><span lang="id">Belum terjawab? Tanya langsung di WhatsApp.</span><span lang="en">Still curious? Just ask on WhatsApp.</span></p></div>
+  <div>
+    <details open><summary><span lang="id">Bagaimana kalau hujan?</span><span lang="en">What if it rains?</span></summary><p><span lang="id">Kita lihat situasinya bersama. Kita bisa menunggu hujan reda, atau pindah ke tanggal lain. Semuanya bisa disesuaikan.</span><span lang="en">We look at the situation together. We can wait for the rain to pass or move to another date. It can all be adjusted.</span></p></details>
+    <details><summary><span lang="id">Bagaimana kalau saya membatalkan?</span><span lang="en">What if I cancel?</span></summary><p><span lang="id">Jika pembatalan dari pihak klien, DP €20 hangus.</span><span lang="en">If the client cancels, the €20 deposit is not refunded.</span></p></details>
+    <details><summary><span lang="id">Kapan foto saya jadi?</span><span lang="en">When do I get my photos?</span></summary><p><span lang="id">Semua foto RAW dikirim maksimal 2×24 jam setelah sesi. Setelah kamu memilih, foto edit selesai dalam 3–5 hari.</span><span lang="en">All RAW photos are sent within 48 hours of the session at most. Once you choose, edited photos are ready in 3–5 days.</span></p></details>
+    <details><summary><span lang="id">Kenapa saya dapat semua RAW?</span><span lang="en">Why do I get all the RAW files?</span></summary><p><span lang="id">Supaya kamu yang memilih foto favoritmu sendiri untuk diedit, dan tidak ada momen yang hilang.</span><span lang="en">So you choose your own favourites for editing, and no moment is left out.</span></p></details>
+    <details><summary><span lang="id">Ada biaya tambahan?</span><span lang="en">Are there extra costs?</span></summary><p><span lang="id">Tidak ada biaya transport. Untuk hal tak terduga atau permintaan di luar jam foto, biayanya €20 per jam kerja.</span><span lang="en">There is no transport fee. For the unexpected, or requests outside the photo time, it is €20 per working hour.</span></p></details>
+    <details><summary><span lang="id">Ada paket wedding atau acara?</span><span lang="en">Do you cover weddings or events?</span></summary><p><span lang="id">Ada. Paket wedding, liputan acara, dan permintaan di luar paket kami sesuaikan dengan kebutuhanmu. Tanyakan lewat WhatsApp.</span><span lang="en">Yes. Wedding packages, event coverage and anything outside our packages are tailored to you. Ask us on WhatsApp.</span></p></details>
+    <details><summary><span lang="id">Paket Guide + Photo itu seperti apa?</span><span lang="en">What is the Guide + Photo package?</span></summary><p><span lang="id">Seharian 8 jam kamu dipandu keliling Paris dan difoto sepanjang perjalanan. Kamu dapat semua RAW dan 15 foto edit.</span><span lang="en">For 8 hours you are guided around Paris and photographed the whole way. You get every RAW file and 15 edited photos.</span></p></details>
+    <details><summary><span lang="id">Bahasa apa yang dipakai?</span><span lang="en">Which languages do you speak?</span></summary><p><span lang="id">Bahasa Indonesia, English, dan Français.</span><span lang="en">Indonesian, English and French.</span></p></details>
+  </div>
+</div></section>
+
+<style>
+.cta{background:var(--green);color:#fff}
+.cta .wrap{display:flex;flex-wrap:wrap;gap:20px 40px;align-items:center;justify-content:space-between}
+.cta h2{color:#fff;max-width:18ch}
+.cta p{margin:8px 0 0;color:#cfe0d8}
+.cta a.ig{color:#fff;font-weight:600}
+footer{padding:22px max(5vw,16px);font-size:14px;color:var(--mute);display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between}
+</style>
+<section class="band cta"><div class="wrap">
+  <div><h2><span lang="id">Siap foto di Paris?</span><span lang="en">Ready for your Paris photos?</span></h2>
+  <p>WhatsApp <span style="white-space:nowrap">+62 858-9286-1162</span> &nbsp;·&nbsp; <a class="ig" href="https://www.instagram.com/ihzaparis.photographer/" target="_blank" rel="noopener">@ihzaparis.photographer</a></p>
+  <p><span lang="id">Review klien ada di highlight "Review" Instagram kami.</span><span lang="en">Client reviews are in our Instagram "Review" highlight.</span></p></div>
+  <a class="btn" href="https://wa.me/6285892861162" target="_blank" rel="noopener"><svg width="20" height="20"><use href="#wa"/></svg><span lang="id">Chat sekarang</span><span lang="en">Message us</span></a>
+</div></section>
+<footer><span>© 2026 Ihza Paris Photographer</span><span><span lang="id">Paris, Prancis · Foto &amp; video</span><span lang="en">Paris, France · Photo &amp; video</span></span></footer>
+
+<style>
+.lb{position:fixed;inset:0;z-index:50;background:rgba(8,10,9,.95);display:none;align-items:center;justify-content:center}
+.lb.on{display:flex}
+.lb img{max-width:calc(100vw - 32px);max-height:calc(100vh - 110px);object-fit:contain}
+.lb button{position:absolute;width:48px;height:48px;border-radius:50%;border:0;background:rgba(255,255,255,.14);color:#fff;font-size:22px;cursor:pointer}
+.lb .x{top:14px;right:14px}.lb .p{left:14px;top:50%}.lb .q{right:14px;top:50%}
+.lb .c{position:absolute;bottom:18px;left:16px;right:16px;text-align:center;color:#d6dbd7;font-size:14px}
+</style>
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Photo"><img id="lbi" alt=""><button class="x" id="lbx" aria-label="Close">✕</button><button class="p" id="lbp" aria-label="Previous">‹</button><button class="q" id="lbn" aria-label="Next">›</button><div class="c" id="lbc"></div></div>
+
+<script>
+{
+const S=[
+ {k:"night",c:"couple",id:"Couple, siang sampai malam",en:"Couple, day into night",w:"Louvre, Trocadéro, Seine",p:"09024 08757 08981 08916 09065 08846 09012 08938 08987 08946 08775 09046"},
+ {k:"family",c:"family",id:"Keluarga",en:"Family",w:"Trocadéro, Louvre, Arc de Triomphe",p:"05258 04863 05208-2 04904 05120 04927 04727 05000 04807 04898 04760 05304"},
+ {k:"couple",c:"couple",id:"Couple",en:"Couple",w:"Trocadéro, Louvre, Seine",p:"01179 01443 01521 00936 01377 00986 01031 01500 01548 01613 01317"},
+ {k:"maternity",c:"family",id:"Maternity",en:"Maternity",w:"Trocadéro, Louvre, Arc de Triomphe",p:"08392 08790 08355 08876 08301 08655-3 08500 09045 08534 09000"},
+ {k:"pw-noir",c:"pre",id:"Prewedding",en:"Prewedding",w:"Palais-Royal, Louvre",p:"04231 04379 04153 04274 04041 04442 04137 04498 04181 04219 04262 04401"},
+ {k:"street",c:"couple",id:"Street & kafe",en:"Street & café",w:"Hôtel de Ville, Île de la Cité, Metro",p:"03354 03416 03444 03310 03394 03313 03258 03337 03425"},
+ {k:"cafe",c:"couple",id:"Couple & kafe",en:"Couple & café",w:"Louvre",p:"07063 07264 06846 07338 07095 07065 07104 07241 07334 07344"},
+ {k:"event",c:"event",id:"Gender reveal",en:"Gender reveal",w:"Paris",p:"09087 09292 09142 09153 09272 09076 09167 09094 09245 09327"},
+ {k:"pw-blanc",c:"pre",id:"Prewedding",en:"Prewedding",w:"Trocadéro, Seine, Bir-Hakeim",p:"03514 03744 03539 03235 03675 03329 03424 03578 03599 03632 03757 03206"},
+ {k:"pw-casual",c:"pre",id:"Prewedding casual",en:"Casual prewedding",w:"Trocadéro",p:"02874 03031 02987 03009 02916 03043 03034 02952"}
+];
+const LAND=new Set(["event-09076","event-09167","event-09245"]);
+/* mix: take one photo from each session in turn, so no client appears twice in a row */
+const ALL=[];const mx=Math.max(...S.map(s=>s.p.split(" ").length));
+for(let i=0;i<mx;i++)S.forEach(s=>{const n=s.p.split(" ")[i];if(n)ALL.push({f:s.k+"-"+n,c:s.c,id:s.id,en:s.en,w:s.w})});
+const C=[["all","Semua","All"],["pre","Prewedding","Prewedding"],["couple","Couple","Couple"],["family","Keluarga & maternity","Family & maternity"],["event","Event","Event"]];
+const HERO=["night-09024","family-05258","maternity-08392","couple-01179","street-03354","pw-noir-04231"];const HC=["Seine","Trocadéro","Trocadéro","Trocadéro","Metro","Palais-Royal"];
+const $=q=>document.querySelector(q);
+let lang="id";try{lang=localStorage.getItem("ipl")||"id"}catch(e){}
+const setLang=l=>{lang=l;document.documentElement.dataset.lang=l;document.documentElement.lang=l;$("#l-id").setAttribute("aria-pressed",l==="id");$("#l-en").setAttribute("aria-pressed",l==="en");try{localStorage.setItem("ipl",l)}catch(e){}};
+$("#l-id").onclick=()=>setLang("id");$("#l-en").onclick=()=>setLang("en");setLang(lang);
+const byF=f=>ALL.find(x=>x.f===f);
+$("#mosaic").innerHTML=HERO.map((f,i)=>`<figure><img src="${i<3?"img":"t"}/${f}.jpg" alt="" data-h="${i}"${i>2?' loading="lazy"':''}><figcaption>${HC[i]}</figcaption></figure>`).join("");
+let cat="all",shown=32,list=ALL;
+$("#chips").innerHTML=C.map((c,i)=>`<button data-c="${c[0]}" aria-pressed="${i===0}"><span lang="id">${c[1]}</span><span lang="en">${c[2]}</span><small>${c[0]==="all"?ALL.length:ALL.filter(x=>x.c===c[0]).length}</small></button>`).join("");
+const render=()=>{list=cat==="all"?ALL:ALL.filter(x=>x.c===cat);const v=list.slice(0,shown);
+ $("#wall").innerHTML=v.map((x,j)=>`<button data-j="${j}" style="aspect-ratio:${LAND.has(x.f)?"3/2":"2/3"}" aria-label="${x.en}"><img src="t/${x.f}.jpg" alt="" loading="lazy"></button>`).join("");
+ $("#more").parentElement.style.display=list.length>shown?"":"none"};
+render();
+$("#more").onclick=()=>{shown+=32;render()};
+$("#chips").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;cat=b.dataset.c;shown=32;document.querySelectorAll("#chips button").forEach(x=>x.setAttribute("aria-pressed",x===b));render()});
+let cur=[],ci=0;
+const show=()=>{const x=cur[ci];$("#lbi").src="img/"+x.f+".jpg";$("#lbc").textContent=(lang==="en"?x.en:x.id)+" · "+x.w+" · "+(ci+1)+"/"+cur.length};
+const open=(arr,i)=>{cur=arr;ci=i;show();$("#lb").classList.add("on");$("#lbx").focus()};
+const close=()=>$("#lb").classList.remove("on");
+const step=d=>{ci=(ci+d+cur.length)%cur.length;show()};
+$("#wall").addEventListener("click",e=>{const b=e.target.closest("[data-j]");if(b)open(list,+b.dataset.j)});
+$("#mosaic").addEventListener("click",e=>{const im=e.target.closest("img");if(im)open(HERO.map(byF),+im.dataset.h)});
+$("#lbx").onclick=close;$("#lbp").onclick=()=>step(-1);$("#lbn").onclick=()=>step(1);
+$("#lb").addEventListener("click",e=>{if(e.target.id==="lb")close()});
+document.addEventListener("keydown",e=>{if(!$("#lb").classList.contains("on"))return;if(e.key==="Escape")close();if(e.key==="ArrowLeft")step(-1);if(e.key==="ArrowRight")step(1)});
+let tx=0;$("#lb").addEventListener("touchstart",e=>{tx=e.touches[0].clientX},{passive:true});$("#lb").addEventListener("touchend",e=>{const d=e.changedTouches[0].clientX-tx;if(Math.abs(d)>50)step(d<0?1:-1)});
+}
+</script>
+</body>
+</html>
